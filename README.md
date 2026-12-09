@@ -119,24 +119,6 @@ The following photographs document the robotic arm assembly and prototype during
 - Investigate sensor-based feedback and closed-loop control.
 - Explore computer vision integration for object detection and manipulation.
 
-## Repository Structure
-
-```text
-arduino-6dof-robotic-arm/
-│
-├── README.md
-│
-├── Code/
-│   └── Robotic_Arm_6DOF.ino
-│
-├── Images/
-│   ├── robotic-arm-assembled.jpg
-│   ├── robotic-arm-side-view.jpg
-│   └── robotic-arm-prototype.jpg
-│
-└── .gitignore
-```
-
 ## Project Status
 
 The robotic arm was previously assembled and programmed using an Arduino Uno. The physical prototype was subsequently dismantled, and the hardware is currently unavailable for further testing.
